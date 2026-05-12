@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">点评报名助手</string>
+    <string name="accessibility_service_label">点评报名助手</string>
+    <string name="accessibility_service_description">仅在大众点评前台时执行免费试报名流程。</string>
+</resources>

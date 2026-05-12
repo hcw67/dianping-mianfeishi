@@ -1,0 +1,16 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "com.codex.dianpingassist"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.codex.dianpingassist"
+        minSdk 26
+        targetSdk 33
+        versionCode 1
+        versionName "0.1.0"
+    }
+}
