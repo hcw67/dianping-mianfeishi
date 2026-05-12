@@ -8,13 +8,7 @@ dianping-mianfeishi-debug.apk
 
 ## 直接安装
 
-手机打开 USB 调试后，在电脑上运行：
-
-```powershell
-adb install -r .\dianping-mianfeishi-debug.apk
-```
-
-如果电脑上还没有配置 `adb`，也可以直接把 `dianping-mianfeishi-debug.apk` 传到手机里，用系统文件管理器安装。
+直接把 `dianping-mianfeishi-debug.apk` 传到手机里，用系统文件管理器安装。
 
 ## 第一次使用
 
